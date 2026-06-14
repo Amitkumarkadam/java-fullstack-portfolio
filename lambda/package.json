@@ -1,0 +1,17 @@
+{
+  "name": "smart-notes-lambda",
+  "version": "1.0.0",
+  "description": "Smart Notes – AWS Lambda backend functions",
+  "main": "index.js",
+  "engines": { "node": ">=20.x" },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.600.0",
+    "@aws-sdk/lib-dynamodb": "^3.600.0",
+    "@aws-sdk/client-s3": "^3.600.0",
+    "@aws-sdk/s3-request-presigner": "^3.600.0",
+    "uuid": "^9.0.1"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

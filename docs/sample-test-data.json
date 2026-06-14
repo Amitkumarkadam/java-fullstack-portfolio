@@ -1,0 +1,52 @@
+[
+  {
+    "noteId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "title": "AWS Lambda Deep Dive",
+    "content": "AWS Lambda is a serverless compute service that lets you run code without provisioning or managing servers.\n\nKey concepts:\n- Event-driven execution\n- Pay-per-invocation pricing\n- Automatic scaling\n- Supports Node.js, Python, Java, Go, Ruby\n\nBest practices:\n1. Keep functions small and single-purpose\n2. Use environment variables for configuration\n3. Enable X-Ray tracing for debugging\n4. Set appropriate memory and timeout values",
+    "category": "Study",
+    "tags": ["AWS", "Lambda", "Serverless", "Cloud"],
+    "attachmentUrl": null,
+    "createdAt": "2026-01-15T08:30:00.000Z",
+    "updatedAt": "2026-01-15T08:30:00.000Z"
+  },
+  {
+    "noteId": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "title": "Q1 Project Goals",
+    "content": "Key deliverables for Q1:\n\n✅ Launch Smart Notes MVP\n⬜ Add user authentication (Cognito)\n⬜ Implement note sharing\n⬜ Add rich text editor\n⬜ Mobile app (React Native)\n\nTeam velocity: 42 story points/sprint\nTarget go-live: March 31",
+    "category": "Work",
+    "tags": ["Goals", "Q1", "Planning"],
+    "attachmentUrl": null,
+    "createdAt": "2026-01-10T14:00:00.000Z",
+    "updatedAt": "2026-01-20T09:15:00.000Z"
+  },
+  {
+    "noteId": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "title": "Recipe Ideas – Italian Week",
+    "content": "Dishes to try this week:\n\n1. Cacio e Pepe\n   - 400g tonnarelli pasta\n   - 200g Pecorino Romano\n   - Black pepper\n\n2. Ribollita (Tuscan bread soup)\n   - Cannellini beans\n   - Cavolo nero\n   - Stale bread\n\n3. Tiramisu\n   - Mascarpone\n   - Savoiardi biscuits\n   - Espresso shots",
+    "category": "Personal",
+    "tags": ["Food", "Cooking", "Italian"],
+    "attachmentUrl": null,
+    "createdAt": "2026-01-22T19:45:00.000Z",
+    "updatedAt": "2026-01-22T19:45:00.000Z"
+  },
+  {
+    "noteId": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "title": "Product Feature: Dark Mode Toggle",
+    "content": "Idea: Add a persistent dark/light mode toggle to the app.\n\nImplementation:\n- Store preference in localStorage\n- MUI ThemeProvider switching\n- Respect prefers-color-scheme media query on first load\n- Animate transition with 0.3s ease\n\nEstimate: 3 hours",
+    "category": "Ideas",
+    "tags": ["Feature", "UI", "DarkMode"],
+    "attachmentUrl": null,
+    "createdAt": "2026-01-25T11:00:00.000Z",
+    "updatedAt": "2026-01-25T11:00:00.000Z"
+  },
+  {
+    "noteId": "e5f6a7b8-c9d0-1234-efab-345678901234",
+    "title": "DynamoDB Best Practices",
+    "content": "Key DynamoDB optimisation notes:\n\n1. Choose partition key wisely – avoid hot partitions\n2. Use GSI (Global Secondary Index) for query patterns beyond PK\n3. Keep item size under 4 KB for optimal throughput\n4. Use DynamoDB Streams for event-driven architectures\n5. Enable point-in-time recovery (PITR) for backups\n6. Use BatchWrite for bulk inserts\n7. Prefer On-Demand billing for unpredictable workloads\n\nCapacity units:\n- 1 RCU = 4 KB strongly consistent read\n- 1 WCU = 1 KB write",
+    "category": "Study",
+    "tags": ["DynamoDB", "AWS", "Database", "Performance"],
+    "attachmentUrl": null,
+    "createdAt": "2026-02-01T07:20:00.000Z",
+    "updatedAt": "2026-02-03T15:30:00.000Z"
+  }
+]
